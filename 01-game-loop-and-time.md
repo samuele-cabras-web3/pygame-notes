@@ -31,13 +31,13 @@ fps = 60
 dt = 0
 
 while running:
-for event in pygame.event.get():
-if event.type == pygame.QUIT:
-running = False
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
 
-screen.fill("blue")
+    screen.fill("blue")
 
-# Update & draw logic goes here
+    # Update & draw logic goes here
 
-pygame.display.flip()
-dt = clock.tick(fps) / 1000
+    pygame.display.flip()
+    dt = clock.tick(fps) / 1000
